@@ -16,6 +16,9 @@
 * [Merging Soon, Already Approved and CI Passed](https://github.com/ggerganov/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+label%3A%22merging+soon%22)
     - Useful to find any PRs overloooked and is already slated to be included very soon
 
+* [Merging Soon, Already Approved](https://github.com/ggerganov/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+label%3A%22merging+soon%22)
+    - Useful to find any PRs that is about to be merged but may be falling behind in CI
+
 * [Approved And CI Passed](https://github.com/ggerganov/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess)
     - Useful to find any PRs that is already approved and may be suitable for final check before either merging immediately or add a merging soon label
 
