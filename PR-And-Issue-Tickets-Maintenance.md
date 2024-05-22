@@ -25,6 +25,6 @@
 #### Using CI Status Filtes
 
 Note: Here is [how to use CI status filters](https://github.blog/2015-06-02-filter-pull-requests-by-status/) (This was not documented in main github docs as [noted in here](https://github.com/refined-github/refined-github/issues/1806))
-* status:success Only pull requests with all successful statuses
-* status:failure Only pull requests that have statuses in the failure or error state
-* status:pending Only pull requests with no statuses or at least one status in the pending state
+* `status:success` Only pull requests with all successful statuses
+* `status:failure` Only pull requests that have statuses in the failure or error state
+* `status:pending` Only pull requests with no statuses or at least one status in the pending state
