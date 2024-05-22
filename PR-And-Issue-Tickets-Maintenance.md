@@ -24,8 +24,8 @@
 
 #### Using CI Status Filters
 
-[search issue and PR(https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests#search-by-commit-status)
-
 * `status:success` Only pull requests with all successful statuses
 * `status:failure` Only pull requests that have statuses in the failure or error state
 * `status:pending` Only pull requests with no statuses or at least one status in the pending state
+
+https://docs.github.com/en/search-github/searching-on-github/searching-issues-and-pull-requests#search-by-commit-status
