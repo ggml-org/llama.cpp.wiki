@@ -17,6 +17,8 @@ Useful information for users that doesn't fit into Readme.
 
 # Technical Details
 
+[![Actions Status](https://github.com/ggerganov/llama.cpp/workflows/CI/badge.svg)](https://github.com/ggerganov/llama.cpp/actions)
+
 These are information useful for Maintainers and Developers which does not fit into code comments
 
 * [[Tensor-Encoding-Schemes]]
