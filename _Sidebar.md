@@ -19,9 +19,10 @@ Useful information for users that doesn't fit into Readme.
 
 These are information useful for Maintainers and Developers which does not fit into code comments
 
-* [[Tensor-Encoding-Schemes]]
+* [[Tensor Encoding Schemes]]
 * [[Terminology]]
 * [[PR And Issue Tickets Maintenance]]
+* [[Dev Notes]]
 
 # Github Actions Main Branch Status
 
