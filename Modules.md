@@ -11,6 +11,7 @@ Incomplete list of modules that can be included in the commit title - feel free 
 - cmake
 - common
 - convert
+- contrib
 - docker
 - docs
 - examples
