@@ -15,6 +15,7 @@ Useful information for users that doesn't fit into Readme.
 * [[GGML Tips & Tricks]]
 * [Chat Templating](https://github.com/ggerganov/llama.cpp/wiki/Templates-supported-by-llama_chat_apply_template)
 * [[Metadata Override]]
+* [[HuggingFace Model Card Metadata Interoperability Consideration]]
 
 # Technical Details
 
