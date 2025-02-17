@@ -3,7 +3,7 @@
 | **K-quants**            | ✅              | ✅                  | ✅         | ✅          | ✅                | ✅        | ✅ 🐢⁵          | ✅ 🐢⁵         | 🚫           |
 | **I-quants**            | ✅ 🐢⁴       | ✅ 🐢⁴           | ✅ 🐢⁴ | ✅          | ✅                | Partial¹        | 🚫           | 🚫          | 🚫           |
 | **Parallel Multi-GPU⁶** | N/A            | N/A                | N/A       | ✅          | ✅                | 🚫        | ❓           | ❓          | ❓           |
-|  **K cache quants**     | ✅              | ❓                  | ✅         | ✅ 🐢³          | Partial⁶ 🐢³ | ❓        | ✅           | 🚫          | 🚫           |
+|  **K cache quants**     | ✅              | ❓                  | ✅         | ✅           | ✅ | ❓        | ✅           | 🚫          | 🚫           |
 | **MoE architecture**    | ✅              | ❓                  | ✅         | ✅          | ✅                | ❓        | Partial² | 🚫          | 🚫           |
 
 * ✅: feature works
