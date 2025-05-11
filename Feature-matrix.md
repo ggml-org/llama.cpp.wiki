@@ -5,7 +5,7 @@
 | **Parallel Multi-GPU⁶** | N/A            | N/A                | N/A       | ✅          | ✅               | Sequential only | Sequential only | ❓          |
 |  **K cache quants**     | ✅              | ✅                | ✅         | ✅         | ✅             | ❓        | ✅          | 🚫         |
 | **MoE architecture**    | ✅              | ✅                | ✅       | ✅          | ✅              | ❓       | ✅          | 🚫          |
-| **Flash Attention**    | ✅              | ✅                 | ✅       | ✅          | ✅              | ❓       | Partial⁷      | 🚫          |
+| **Flash Attention**    | ✅              | ✅                 | ✅       | ✅          | ✅              | ❓       | ✅         | 🚫          |
 
 * ✅: feature works
 * 🚫: feature does not work
@@ -17,4 +17,3 @@
 * ⁴: Slower than K-quants of comparable size
 * ⁵: Generally the CUDA or ROCM backends are faster, though there are cases where Vulkan has faster text generation. See #10879 for benchmarks. 
 * ⁶: By default, all GPU backends can utilize multiple devices by running them sequentially. The CUDA code (which is also used for ROCm via HIP) also has code for running GPUs in parallel via `--split-mode row`. However, this is optimized relatively poorly and is only faster if the interconnect speed is fast vs. the speed of a single GPU.
-* ⁷: This is only implemented for coopmat2. Otherwise the Flash Attention ops will run slowly on CPU instead.
