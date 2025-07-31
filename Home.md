@@ -7,8 +7,6 @@ Welcome to the llama.cpp wiki!
 ```sh
 yay -S llama.cpp
 yay -S llama.cpp-cuda
-yay -S llama.cpp-hip
-yay -S llama.cpp-vulkan
 ```
 
 ### Nix
