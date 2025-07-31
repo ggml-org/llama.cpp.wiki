@@ -5,9 +5,10 @@ Welcome to the llama.cpp wiki!
 ### [ArchLinux](https://aur.archlinux.org/packages/llama-cpp)
 
 ```sh
-yay -S llama-cpp
-yay -S llama-cpp-cuda
-yay -S llama-cpp-opencl
+yay -S llama.cpp
+yay -S llama.cpp-cuda
+yay -S llama.cpp-hip
+yay -S llama.cpp-vulkan
 ```
 
 ### Nix
