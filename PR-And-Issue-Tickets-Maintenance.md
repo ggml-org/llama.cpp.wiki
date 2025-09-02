@@ -3,30 +3,30 @@
 
 ### PRs for those who want to help
 
-* [Low Complexity PRs needing attention](https://github.com/ggerganov/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Arequired+label%3A%22review+complexity+%3A+low%22+)
+* [Low Complexity PRs needing attention](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Arequired+label%3A%22review+complexity+%3A+low%22+)
     - Trivial changes to code that most beginner devs (or those who want a break) can tackle. e.g. UI fix
-* [Medium Complexity PRs needing attention](https://github.com/ggerganov/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Arequired+label%3A%22review+complexity+%3A+medium%22 )
+* [Medium Complexity PRs needing attention](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Arequired+label%3A%22review+complexity+%3A+medium%22 )
     - Generally require more time to grok but manageable by beginner to medium expertise level
-* [High Complexity PRs needing attention](https://github.com/ggerganov/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Arequired+label%3A%22review+complexity+%3A+high%22)
+* [High Complexity PRs needing attention](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Arequired+label%3A%22review+complexity+%3A+high%22)
     - Generally require indepth knowledge of LLMs or GPUs
 
 
 ### PRs for those who want to merge
 
-* [Merging Soon, Already Approved and CI Passed](https://github.com/ggerganov/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+label%3A%22merge+ready%22)
+* [Merging Soon, Already Approved and CI Passed](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess+label%3A%22merge+ready%22)
     - Useful to find any PRs overloooked and is already slated to be included very soon
 
-* [Merging Soon, Already Approved](https://github.com/ggerganov/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+label%3A%22merge+ready%22)
+* [Merging Soon, Already Approved](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+label%3A%22merge+ready%22)
     - Useful to find any PRs that is about to be merged but may be falling behind in CI
 
-* [Approved And CI Passed](https://github.com/ggerganov/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess)
+* [Approved And CI Passed](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Asuccess)
     - Useful to find any PRs that is already approved and may be suitable for final check before either merging immediately or add a merging soon label
 
-* [Approved And CI Not Passed](https://github.com/ggerganov/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Afailure)
+* [Approved And CI Not Passed](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved+status%3Afailure)
     - Useful to find any PRs that is already approved and but needs focused CI fixes to get back on track
 
 
-* [Not Reviewed But CI Passed And Recently Updated](https://github.com/ggerganov/llama.cpp/pulls?q=is%3Apr+is%3Aopen+status%3Asuccess+review%3Arequired+sort%3Aupdated-desc)
+* [Not Reviewed But CI Passed And Recently Updated](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+is%3Aopen+status%3Asuccess+review%3Arequired+sort%3Aupdated-desc)
     - Useful to find any PRs that has not yet been reviewed, but is actively being worked on and has passing CI checks
 
 #### Using CI Status Filters
